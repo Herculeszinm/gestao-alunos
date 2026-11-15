@@ -1,30 +1,30 @@
-# DevTech Academy - Gerenciamento de Alunos
+# DevTech Academy – Gestão de Alunos
 
-CRUD de alunos em HTML + JavaScript puro, com relatórios usando
-`filter`, `map`, `reduce`, `sort` e `forEach`.
+Sistema de cadastro de alunos feito com HTML, CSS, JavaScript puro e Bootstrap 5.
 
-## Como rodar (Docker)
+## Arquivos
+
+- `index.html` – estrutura da página
+- `style.css` – estilos próprios
+- `script.js` – classe `Aluno`, CRUD e relatórios
+
+## Como rodar com Docker
 
 ```bash
-docker compose up --build
+docker compose up -d --build
 ```
 
-Acesse http://localhost:8081
+Abra http://localhost:8081
 
-## Estrutura
-
-- `index.html`: formulário, tabela e botões de relatório
-- `Aluno.js`: classe `Aluno` (construtor, get/set, `isAprovado()`, `toString()`)
-- `script.js`: eventos, CRUD, arrow functions e relatórios
-- `Dockerfile` / `docker-compose.yml`: ambiente de desenvolvimento
+Para parar: `docker compose down`
 
 ## Versionamento
 
 ```bash
 git init
 git add .
-git commit -m "feat: sistema de gerenciamento de alunos"
+git commit -m "Sistema de gestão de alunos"
 git branch -M main
-git remote add origin <URL_DO_REPOSITORIO>
+git remote add origin https://github.com/SEU_USUARIO/gestao-alunos.git
 git push -u origin main
 ```
